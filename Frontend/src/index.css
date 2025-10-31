@@ -1,0 +1,43 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Default color scheme */
+  color-scheme: light dark;
+  color: #213547;
+  background-color: #ffffff;
+}
+
+/* ✅ Remove unwanted layout restrictions */
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff; /* light mode default */
+}
+
+/* Optional: Reset link styling for Bootstrap harmony */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Make buttons behave consistently */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Optional light mode adjustments */
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+}
